@@ -1,4 +1,4 @@
 # demo
 my simple repo 
 <br>
-by Dhanashri Thote
+by Dhanashri (aaru)
